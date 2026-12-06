@@ -1620,6 +1620,9 @@ http://190.60.52.28:45000/play/a0gt
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="Deportes",Win Sports +
 http://186.33.57.100:8000/play/a2la
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c7/Major_League_Soccer_logo.svg/1280px-Major_League_Soccer_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Deportes",MLS
+http://108.175.13.7/live/cfc0a80a-89ba-4820-89a1-9ff08353656b/3a2977c11ca3bfad/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/Telemundo-nuevo-logo.png" group-title="",Telemundo
 http://200.115.96.61:9090/play/a0ii/index.m3u8
 

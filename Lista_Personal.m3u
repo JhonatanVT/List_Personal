@@ -1635,6 +1635,9 @@ http://186.33.57.100:8000/play/a2la
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c7/Major_League_Soccer_logo.svg/1280px-Major_League_Soccer_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="Deportes",MLS
 http://108.175.13.7/live/cfc0a80a-89ba-4820-89a1-9ff08353656b/3a2977c11ca3bfad/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/99/Azteca_Cinema_Logo_2023.svg/revision/latest/scale-to-width-down/280?cb=20230707174037" group-title="Cine y Series",Azteca Cinema
+http://177.74.205.189:8000/play/a013/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-movies.png" group-title="Cine y Series", ENT Movies
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 

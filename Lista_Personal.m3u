@@ -1644,7 +1644,7 @@ http://177.74.205.189:8000/play/a013/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-movies.png" group-title="Cine y Series", ENT Movies
 https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 
-#EXTINF:-1 group-title="FreeTV" tvg-logo="https://www.parsatv.com/index_files/channels/freetvaccion.png" group-title="Cine y Series", FreeTV Acción
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/freetvaccion.png" group-title="Cine y Series", FreeTV Acción
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/Telemundo-nuevo-logo.png" group-title="",Telemundo

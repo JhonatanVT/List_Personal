@@ -1648,6 +1648,9 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/freetvaccion.png" group-title="Cine y Series", FreeTV Acción
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16200
 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bb/TVCEcuador2023.png/revision/latest/scale-to-width-down/1200?cb=20230215230242&path-prefix=es" group-title="Entretenimiento",TVC
+http://45.70.201.81:8000/play/a343/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/84/Telemundo-nuevo-logo.png" group-title="",Telemundo
 http://200.115.96.61:9090/play/a0ii/index.m3u8
 
